@@ -15,6 +15,8 @@ document.forms[0].submit();
 ```
 
 this last js part will make the victim browser to execute the above http request without any action from the user like clicking any submit
-button or smug.
+button or smtg.
+
+
 
 
