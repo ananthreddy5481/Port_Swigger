@@ -1,4 +1,7 @@
-<img width="1023" height="280" alt="image" src="https://github.com/user-attachments/assets/2b25edb4-5eaf-4040-8b15-b01dffc2fa57" /><img width="1023" height="280" alt="image" src="https://github.com/user-attachments/assets/3815f6c0-ac54-42e6-9d28-94c45f5aa786" />## Lab: CSRF vulnerability with no defenses
+<img width="1023" height="280" alt="image" src="https://github.com/user-attachments/assets/2b25edb4-5eaf-4040-8b15-b01dffc2fa57" />
+<img width="1023" height="280" alt="image" src="https://github.com/user-attachments/assets/3815f6c0-ac54-42e6-9d28-94c45f5aa786" />
+
+## Lab: CSRF vulnerability with no defenses
 
 **payload :**
 ```
